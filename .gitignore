@@ -1,0 +1,20 @@
+# Runtime data
+uploads/
+database/*.db
+
+# Test files
+scratch_test.py
+scratch_test_real.py
+test_noise.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.pytest_cache/

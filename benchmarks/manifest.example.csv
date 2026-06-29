@@ -1,0 +1,7 @@
+path,label
+real/example_camera_photo.jpg,real
+ai/example_diffusion_image.png,ai
+edited/example_photoshop_export.jpg,real
+compressed/example_social_media_reupload.jpg,real
+video/example_deepfake.mp4,deepfake
+audio/example_tts_clone.wav,spoof
