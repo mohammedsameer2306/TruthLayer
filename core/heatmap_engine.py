@@ -198,7 +198,7 @@ class HeatmapEngine:
     ) -> Image.Image:
         """Apply a colormap heatmap as overlay on the original image."""
         # Colormap: green (authentic) → yellow → red (suspicious)
-        cmap = plt.cm.get_cmap("RdYlGn_r")
+        cmap = plt.get_cmap("RdYlGn_r")
         colored  = (cmap(heatmap)[:, :, :3] * 255).astype(np.uint8)
         heat_img = Image.fromarray(colored).convert("RGBA")
 
